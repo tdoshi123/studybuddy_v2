@@ -1,5 +1,7 @@
 # StudyBuddy 
 
+https://studdy-buddy-vercel.vercel.app/lis/student/dashboard
+
 A modern Student Information System (SIS) designed specifically for K-12 students, teachers, and parents. StudyBuddy aims to simplify academic life by providing an intuitive platform to manage courses, assignments, grades, and communication—all in one place.
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)
